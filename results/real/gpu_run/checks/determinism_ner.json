@@ -1,0 +1,12 @@
+{
+ "records": 128,
+ "agreement_batch1_no_cache": 0.9921875,
+ "agreement_rerun": 1.0,
+ "prefix_check": {
+  "agreement": 1.0,
+  "enabled": true,
+  "prefix_tokens": 209,
+  "sample": 16
+ },
+ "seconds": 404.5
+}

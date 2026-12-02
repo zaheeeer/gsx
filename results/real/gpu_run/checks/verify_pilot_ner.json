@@ -1,0 +1,69 @@
+{
+ "records": 256,
+ "candidates": 1328,
+ "variants": {
+  "v2a": {
+   "tpr": 0.8203,
+   "fpr": 0.1984,
+   "j": 0.6219,
+   "oracle_tuples": 562,
+   "other_candidates": 766,
+   "tpr_by_k": {
+    "1": 0.875,
+    "2": 0.7677,
+    "3": 0.8182,
+    "4": 0.8351
+   },
+   "source": "measured",
+   "mean_prompt_tokens": 230.1
+  },
+  "v2b": {
+   "tpr": 0.8719,
+   "fpr": 0.2285,
+   "j": 0.6434,
+   "oracle_tuples": 562,
+   "other_candidates": 766,
+   "tpr_by_k": {
+    "1": 0.9583,
+    "2": 0.8283,
+    "3": 0.8636,
+    "4": 0.8842
+   },
+   "source": "measured",
+   "mean_prompt_tokens": 277.1
+  },
+  "v2c": {
+   "tpr": 0.9146,
+   "fpr": 0.2715,
+   "j": 0.6431,
+   "oracle_tuples": 562,
+   "other_candidates": 766,
+   "tpr_by_k": {
+    "1": 1.0,
+    "2": 0.8687,
+    "3": 0.8896,
+    "4": 0.9368
+   },
+   "source": "measured",
+   "mean_prompt_tokens": 214.8
+  },
+  "v1": {
+   "tpr": 0.4769,
+   "fpr": 0.0535,
+   "j": 0.4233,
+   "oracle_tuples": 562,
+   "other_candidates": 766,
+   "tpr_by_k": {
+    "1": 0.75,
+    "2": 0.5657,
+    "3": 0.487,
+    "4": 0.4175
+   },
+   "source": "stored",
+   "mean_prompt_tokens": 187.1
+  }
+ },
+ "chosen": "v2b",
+ "tolerance": 0.02,
+ "seconds": 344.1
+}

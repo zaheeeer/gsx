@@ -1,0 +1,148 @@
+{
+ "absa_acs": {
+  "records": 20000,
+  "oracle_tuples_per_record": 1.522,
+  "oracle_ended_rate": 0.9999,
+  "extract_cost_mean": 355.0,
+  "verify_variant": "v2c",
+  "verify_stats": {
+   "tpr": 0.8845,
+   "fpr": 0.2378,
+   "j": 0.6467,
+   "oracle_tuples": 20336,
+   "other_candidates": 63120,
+   "tpr_by_k": {
+    "1": 0.9101,
+    "2": 0.8748,
+    "3": 0.8606,
+    "4": 0.8594
+   }
+  },
+  "verify_stats_v1_same_records": {
+   "tpr": 0.7524,
+   "fpr": 0.1678,
+   "j": 0.5845,
+   "oracle_tuples": 20336,
+   "other_candidates": 63120,
+   "tpr_by_k": {
+    "1": 0.8186,
+    "2": 0.7321,
+    "3": 0.6929,
+    "4": 0.6452
+   }
+  },
+  "verify_yes_rate_on_oracle_tuples": 0.8845,
+  "verify_yes_rate_on_other_candidates": 0.2378,
+  "verify_cost_mean": 253.5,
+  "verify_calls_per_record": 4.173,
+  "proxies": {
+   "Qwen2_5-0_5B-Instruct": {
+    "precision": 0.1348,
+    "recall": 0.1531,
+    "auroc": 0.6402,
+    "candidates_per_record": 1.728,
+    "ended_rate": 0.6704,
+    "mean_missing_mass": 0.3493,
+    "tokens_per_record": 311.1
+   },
+   "Qwen2_5-1_5B-Instruct": {
+    "precision": 0.2909,
+    "recall": 0.4267,
+    "auroc": 0.7279,
+    "candidates_per_record": 2.232,
+    "ended_rate": 0.9181,
+    "mean_missing_mass": 0.3693,
+    "tokens_per_record": 324.1
+   },
+   "Qwen2_5-3B-Instruct": {
+    "precision": 0.6268,
+    "recall": 0.498,
+    "auroc": 0.7478,
+    "candidates_per_record": 1.209,
+    "ended_rate": 0.9996,
+    "mean_missing_mass": 0.0482,
+    "tokens_per_record": 305.7
+   }
+  }
+ },
+ "ner": {
+  "records": 20000,
+  "oracle_tuples_per_record": 3.053,
+  "oracle_ended_rate": 0.9885,
+  "extract_cost_mean": 340.1,
+  "verify_variant": "v2b",
+  "verify_stats": {
+   "tpr": 0.8737,
+   "fpr": 0.2221,
+   "j": 0.6516,
+   "oracle_tuples": 44728,
+   "other_candidates": 57253,
+   "tpr_by_k": {
+    "1": 0.8435,
+    "2": 0.8647,
+    "3": 0.8739,
+    "4": 0.8787
+   }
+  },
+  "verify_stats_v1_same_records": {
+   "tpr": 0.4593,
+   "fpr": 0.0584,
+   "j": 0.4009,
+   "oracle_tuples": 44728,
+   "other_candidates": 57253,
+   "tpr_by_k": {
+    "1": 0.6498,
+    "2": 0.5658,
+    "3": 0.4789,
+    "4": 0.4068
+   }
+  },
+  "verify_yes_rate_on_oracle_tuples": 0.8737,
+  "verify_yes_rate_on_other_candidates": 0.2221,
+  "verify_cost_mean": 281.2,
+  "verify_calls_per_record": 5.099,
+  "proxies": {
+   "Qwen2_5-0_5B-Instruct": {
+    "precision": 0.3734,
+    "recall": 0.2678,
+    "auroc": 0.742,
+    "candidates_per_record": 2.19,
+    "ended_rate": 0.7294,
+    "mean_missing_mass": 0.5015,
+    "tokens_per_record": 280.3
+   },
+   "Qwen2_5-1_5B-Instruct": {
+    "precision": 0.6536,
+    "recall": 0.4075,
+    "auroc": 0.6821,
+    "candidates_per_record": 1.903,
+    "ended_rate": 0.9754,
+    "mean_missing_mass": 0.3229,
+    "tokens_per_record": 272.7
+   },
+   "Qwen2_5-3B-Instruct": {
+    "precision": 0.6308,
+    "recall": 0.6466,
+    "auroc": 0.7192,
+    "candidates_per_record": 3.13,
+    "ended_rate": 0.9593,
+    "mean_missing_mass": 0.1284,
+    "tokens_per_record": 281.3
+   }
+  }
+ },
+ "gpu_hours": {
+  "proxy/absa_acs/Qwen2_5-0_5B-Instruct": 0.301,
+  "proxy/ner/Qwen2_5-0_5B-Instruct": 0.472,
+  "proxy/absa_acs/Qwen2_5-1_5B-Instruct": 0.845,
+  "proxy/ner/Qwen2_5-1_5B-Instruct": 0.691,
+  "proxy/absa_acs/Qwen2_5-3B-Instruct": 0.633,
+  "proxy/ner/Qwen2_5-3B-Instruct": 1.128,
+  "oracle/absa_acs/Qwen2_5-7B-Instruct": 1.321,
+  "oracle/ner/Qwen2_5-7B-Instruct": 1.719,
+  "verify/absa_acs": 2.935,
+  "verify/ner": 4.181,
+  "verify_pilot/absa_acs": 0.063,
+  "verify_pilot/ner": 0.096
+ }
+}

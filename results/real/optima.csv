@@ -1,0 +1,121 @@
+cache,gamma,family,opt_cost_norm,config
+absa_acs__Qwen2_5-0_5B-Instruct,0.6,rc,0.4944593675213435,"(0.0, 0.0, 0.847562, 1.0)"
+absa_acs__Qwen2_5-0_5B-Instruct,0.6,fo,1.0,
+absa_acs__Qwen2_5-0_5B-Instruct,0.6,gsx_noverify,0.48974261096407146,"(0.835304, 0.835304, 0.819623, 0.452047)"
+absa_acs__Qwen2_5-0_5B-Instruct,0.6,gsx_nodrop,0.4944593675213435,"(0.0, 0.0, 0.847562, 1.0)"
+absa_acs__Qwen2_5-0_5B-Instruct,0.6,gsx,0.48974261096407146,"(0.835304, 0.835304, 0.819623, 0.452047)"
+absa_acs__Qwen2_5-0_5B-Instruct,0.7,rc,0.6279785389407793,"(0.0, 0.0, 0.847562, 0.452047)"
+absa_acs__Qwen2_5-0_5B-Instruct,0.7,fo,1.0,
+absa_acs__Qwen2_5-0_5B-Instruct,0.7,gsx_noverify,0.594338511727097,"(0.835304, 0.835304, 0.802344, 0.354293)"
+absa_acs__Qwen2_5-0_5B-Instruct,0.7,gsx_nodrop,0.6279785389407793,"(0.0, 0.0, 0.847562, 0.452047)"
+absa_acs__Qwen2_5-0_5B-Instruct,0.7,gsx,0.594338511727097,"(0.835304, 0.835304, 0.802344, 0.354293)"
+absa_acs__Qwen2_5-0_5B-Instruct,0.8,rc,0.7297975735875156,"(0.0, 0.0, 0.873679, 0.497925)"
+absa_acs__Qwen2_5-0_5B-Instruct,0.8,fo,1.0,
+absa_acs__Qwen2_5-0_5B-Instruct,0.8,gsx_noverify,0.7297975735875156,"(0.0, 0.0, 0.873679, 0.497925)"
+absa_acs__Qwen2_5-0_5B-Instruct,0.8,gsx_nodrop,0.7297975735875156,"(0.0, 0.0, 0.873679, 0.497925)"
+absa_acs__Qwen2_5-0_5B-Instruct,0.8,gsx,0.7297975735875156,"(0.0, 0.0, 0.873679, 0.497925)"
+absa_acs__Qwen2_5-0_5B-Instruct,0.9,rc,0.8465008866983972,"(0.0, 0.0, 0.873679, 0.354293)"
+absa_acs__Qwen2_5-0_5B-Instruct,0.9,fo,1.0,
+absa_acs__Qwen2_5-0_5B-Instruct,0.9,gsx_noverify,0.8465008866983972,"(0.0, 0.0, 0.873679, 0.354293)"
+absa_acs__Qwen2_5-0_5B-Instruct,0.9,gsx_nodrop,0.8465008866983972,"(0.0, 0.0, 0.873679, 0.354293)"
+absa_acs__Qwen2_5-0_5B-Instruct,0.9,gsx,0.8465008866983972,"(0.0, 0.0, 0.873679, 0.354293)"
+absa_acs__Qwen2_5-1_5B-Instruct,0.6,rc,0.439661265717944,"(0.0, 0.0, 0.84946, 0.547475)"
+absa_acs__Qwen2_5-1_5B-Instruct,0.6,fo,1.0,
+absa_acs__Qwen2_5-1_5B-Instruct,0.6,gsx_noverify,0.343895021670937,"(0.879013, 0.879013, 0.781855, 0.49027)"
+absa_acs__Qwen2_5-1_5B-Instruct,0.6,gsx_nodrop,0.439661265717944,"(0.0, 0.0, 0.84946, 0.547475)"
+absa_acs__Qwen2_5-1_5B-Instruct,0.6,gsx,0.343895021670937,"(0.879013, 0.879013, 0.781855, 0.49027)"
+absa_acs__Qwen2_5-1_5B-Instruct,0.7,rc,0.5049256483321759,"(0.0, 0.0, 0.883496, 1.0)"
+absa_acs__Qwen2_5-1_5B-Instruct,0.7,fo,1.0,
+absa_acs__Qwen2_5-1_5B-Instruct,0.7,gsx_noverify,0.5049256483321759,"(0.0, 0.0, 0.883496, 1.0)"
+absa_acs__Qwen2_5-1_5B-Instruct,0.7,gsx_nodrop,0.5049256483321759,"(0.0, 0.0, 0.883496, 1.0)"
+absa_acs__Qwen2_5-1_5B-Instruct,0.7,gsx,0.5049256483321759,"(0.0, 0.0, 0.883496, 1.0)"
+absa_acs__Qwen2_5-1_5B-Instruct,0.8,rc,0.7044543389061283,"(0.0, 0.0, 0.916867, 1.0)"
+absa_acs__Qwen2_5-1_5B-Instruct,0.8,fo,1.0,
+absa_acs__Qwen2_5-1_5B-Instruct,0.8,gsx_noverify,0.6347551965878663,"(0.895725, 0.895725, 0.883496, 0.49027)"
+absa_acs__Qwen2_5-1_5B-Instruct,0.8,gsx_nodrop,0.6733587628197995,"(0.895725, 0.0, 0.883496, 0.49027)"
+absa_acs__Qwen2_5-1_5B-Instruct,0.8,gsx,0.6347551965878663,"(0.895725, 0.895725, 0.883496, 0.49027)"
+absa_acs__Qwen2_5-1_5B-Instruct,0.9,rc,0.7652553677298126,"(0.0, 0.0, 0.916867, 0.49027)"
+absa_acs__Qwen2_5-1_5B-Instruct,0.9,fo,1.0,
+absa_acs__Qwen2_5-1_5B-Instruct,0.9,gsx_noverify,0.7652553677298126,"(0.0, 0.0, 0.916867, 0.49027)"
+absa_acs__Qwen2_5-1_5B-Instruct,0.9,gsx_nodrop,0.7652553677298126,"(0.0, 0.0, 0.916867, 0.49027)"
+absa_acs__Qwen2_5-1_5B-Instruct,0.9,gsx,0.7652553677298126,"(0.0, 0.0, 0.916867, 0.49027)"
+absa_acs__Qwen2_5-3B-Instruct,0.6,rc,0.14356921811371995,"(0.0, 0.0, 0.880604, 0.183016)"
+absa_acs__Qwen2_5-3B-Instruct,0.6,fo,1.0,
+absa_acs__Qwen2_5-3B-Instruct,0.6,gsx_noverify,0.14356921811371995,"(0.0, 0.0, 0.880604, 0.183016)"
+absa_acs__Qwen2_5-3B-Instruct,0.6,gsx_nodrop,0.14356921811371995,"(0.0, 0.0, 0.880604, 0.183016)"
+absa_acs__Qwen2_5-3B-Instruct,0.6,gsx,0.14356921811371995,"(0.0, 0.0, 0.880604, 0.183016)"
+absa_acs__Qwen2_5-3B-Instruct,0.7,rc,0.3053856891526995,"(0.0, 0.0, 0.953416, 0.353303)"
+absa_acs__Qwen2_5-3B-Instruct,0.7,fo,1.0,
+absa_acs__Qwen2_5-3B-Instruct,0.7,gsx_noverify,0.3053856891526995,"(0.0, 0.0, 0.953416, 0.353303)"
+absa_acs__Qwen2_5-3B-Instruct,0.7,gsx_nodrop,0.3053856891526995,"(0.0, 0.0, 0.953416, 0.353303)"
+absa_acs__Qwen2_5-3B-Instruct,0.7,gsx,0.3053856891526995,"(0.0, 0.0, 0.953416, 0.353303)"
+absa_acs__Qwen2_5-3B-Instruct,0.8,rc,0.4741003779208577,"(0.0, 0.0, 0.953416, 0.008107)"
+absa_acs__Qwen2_5-3B-Instruct,0.8,fo,1.0,
+absa_acs__Qwen2_5-3B-Instruct,0.8,gsx_noverify,0.4741003779208577,"(0.0, 0.0, 0.953416, 0.008107)"
+absa_acs__Qwen2_5-3B-Instruct,0.8,gsx_nodrop,0.4741003779208577,"(0.0, 0.0, 0.953416, 0.008107)"
+absa_acs__Qwen2_5-3B-Instruct,0.8,gsx,0.4741003779208577,"(0.0, 0.0, 0.953416, 0.008107)"
+absa_acs__Qwen2_5-3B-Instruct,0.9,rc,0.6925784964017934,"(0.0, 0.0, 0.985891, 0.000386)"
+absa_acs__Qwen2_5-3B-Instruct,0.9,fo,1.0,
+absa_acs__Qwen2_5-3B-Instruct,0.9,gsx_noverify,0.6925784964017934,"(0.0, 0.0, 0.985891, 0.000386)"
+absa_acs__Qwen2_5-3B-Instruct,0.9,gsx_nodrop,0.6925784964017934,"(0.0, 0.0, 0.985891, 0.000386)"
+absa_acs__Qwen2_5-3B-Instruct,0.9,gsx,0.6925784964017934,"(0.0, 0.0, 0.985891, 0.000386)"
+ner__Qwen2_5-0_5B-Instruct,0.6,rc,0.5040806845929827,"(0.0, 0.0, 0.707427, 0.602821)"
+ner__Qwen2_5-0_5B-Instruct,0.6,fo,1.0,
+ner__Qwen2_5-0_5B-Instruct,0.6,gsx_noverify,0.5040806845929827,"(0.0, 0.0, 0.707427, 0.602821)"
+ner__Qwen2_5-0_5B-Instruct,0.6,gsx_nodrop,0.5040806845929827,"(0.0, 0.0, 0.707427, 0.602821)"
+ner__Qwen2_5-0_5B-Instruct,0.6,gsx,0.5040806845929827,"(0.0, 0.0, 0.707427, 0.602821)"
+ner__Qwen2_5-0_5B-Instruct,0.7,rc,0.6007071148098655,"(0.0, 0.0, 0.618067, 0.477183)"
+ner__Qwen2_5-0_5B-Instruct,0.7,fo,1.0,
+ner__Qwen2_5-0_5B-Instruct,0.7,gsx_noverify,0.6007071148098655,"(0.0, 0.0, 0.618067, 0.477183)"
+ner__Qwen2_5-0_5B-Instruct,0.7,gsx_nodrop,0.6007071148098655,"(0.0, 0.0, 0.618067, 0.477183)"
+ner__Qwen2_5-0_5B-Instruct,0.7,gsx,0.6007071148098655,"(0.0, 0.0, 0.618067, 0.477183)"
+ner__Qwen2_5-0_5B-Instruct,0.8,rc,1.0,"(0.0, 0.0, 1.01, 0.477183)"
+ner__Qwen2_5-0_5B-Instruct,0.8,fo,1.0,
+ner__Qwen2_5-0_5B-Instruct,0.8,gsx_noverify,1.0,"(0.0, 0.0, 1.01, 0.477183)"
+ner__Qwen2_5-0_5B-Instruct,0.8,gsx_nodrop,1.0,"(0.0, 0.0, 1.01, 0.477183)"
+ner__Qwen2_5-0_5B-Instruct,0.8,gsx,1.0,"(0.0, 0.0, 1.01, 0.477183)"
+ner__Qwen2_5-0_5B-Instruct,0.9,rc,1.0,"(0.0, 0.0, 1.01, 0.477183)"
+ner__Qwen2_5-0_5B-Instruct,0.9,fo,1.0,
+ner__Qwen2_5-0_5B-Instruct,0.9,gsx_noverify,1.0,"(0.0, 0.0, 1.01, 0.477183)"
+ner__Qwen2_5-0_5B-Instruct,0.9,gsx_nodrop,1.0,"(0.0, 0.0, 1.01, 0.477183)"
+ner__Qwen2_5-0_5B-Instruct,0.9,gsx,1.0,"(0.0, 0.0, 1.01, 0.477183)"
+ner__Qwen2_5-1_5B-Instruct,0.6,rc,0.26866393523357573,"(0.0, 0.0, 0.758001, 0.613961)"
+ner__Qwen2_5-1_5B-Instruct,0.6,fo,1.0,
+ner__Qwen2_5-1_5B-Instruct,0.6,gsx_noverify,0.26866393523357573,"(0.0, 0.0, 0.758001, 0.613961)"
+ner__Qwen2_5-1_5B-Instruct,0.6,gsx_nodrop,0.26866393523357573,"(0.0, 0.0, 0.758001, 0.613961)"
+ner__Qwen2_5-1_5B-Instruct,0.6,gsx,0.26866393523357573,"(0.0, 0.0, 0.758001, 0.613961)"
+ner__Qwen2_5-1_5B-Instruct,0.7,rc,0.42896083524812967,"(0.0, 0.0, 0.79302, 0.528123)"
+ner__Qwen2_5-1_5B-Instruct,0.7,fo,1.0,
+ner__Qwen2_5-1_5B-Instruct,0.7,gsx_noverify,0.42896083524812967,"(0.0, 0.0, 0.79302, 0.528123)"
+ner__Qwen2_5-1_5B-Instruct,0.7,gsx_nodrop,0.42896083524812967,"(0.0, 0.0, 0.79302, 0.528123)"
+ner__Qwen2_5-1_5B-Instruct,0.7,gsx,0.42896083524812967,"(0.0, 0.0, 0.79302, 0.528123)"
+ner__Qwen2_5-1_5B-Instruct,0.8,rc,0.5583244760220455,"(0.0, 0.0, 0.708018, 0.313431)"
+ner__Qwen2_5-1_5B-Instruct,0.8,fo,1.0,
+ner__Qwen2_5-1_5B-Instruct,0.8,gsx_noverify,0.5583244760220455,"(0.0, 0.0, 0.708018, 0.313431)"
+ner__Qwen2_5-1_5B-Instruct,0.8,gsx_nodrop,0.5583244760220455,"(0.0, 0.0, 0.708018, 0.313431)"
+ner__Qwen2_5-1_5B-Instruct,0.8,gsx,0.5583244760220455,"(0.0, 0.0, 0.708018, 0.313431)"
+ner__Qwen2_5-1_5B-Instruct,0.9,rc,0.7496425468481938,"(0.0, 0.0, 0.849403, 0.313431)"
+ner__Qwen2_5-1_5B-Instruct,0.9,fo,1.0,
+ner__Qwen2_5-1_5B-Instruct,0.9,gsx_noverify,0.7496425468481938,"(0.0, 0.0, 0.849403, 0.313431)"
+ner__Qwen2_5-1_5B-Instruct,0.9,gsx_nodrop,0.7496425468481938,"(0.0, 0.0, 0.849403, 0.313431)"
+ner__Qwen2_5-1_5B-Instruct,0.9,gsx,0.7496425468481938,"(0.0, 0.0, 0.849403, 0.313431)"
+ner__Qwen2_5-3B-Instruct,0.6,rc,0.0,"(0.0, 0.0, 0.0, 1.0)"
+ner__Qwen2_5-3B-Instruct,0.6,fo,0.0,"(0.0, 0.0, 0.0, 1.0)"
+ner__Qwen2_5-3B-Instruct,0.6,gsx_noverify,0.0,"(0.0, 0.0, 0.0, 1.0)"
+ner__Qwen2_5-3B-Instruct,0.6,gsx_nodrop,0.0,"(0.0, 0.0, 0.0, 1.0)"
+ner__Qwen2_5-3B-Instruct,0.6,gsx,0.0,"(0.0, 0.0, 0.0, 1.0)"
+ner__Qwen2_5-3B-Instruct,0.7,rc,0.1464869918806755,"(0.0, 0.0, 0.783477, 0.523634)"
+ner__Qwen2_5-3B-Instruct,0.7,fo,1.0,
+ner__Qwen2_5-3B-Instruct,0.7,gsx_noverify,0.1464869918806755,"(0.0, 0.0, 0.783477, 0.523634)"
+ner__Qwen2_5-3B-Instruct,0.7,gsx_nodrop,0.1464869918806755,"(0.0, 0.0, 0.783477, 0.523634)"
+ner__Qwen2_5-3B-Instruct,0.7,gsx,0.1464869918806755,"(0.0, 0.0, 0.783477, 0.523634)"
+ner__Qwen2_5-3B-Instruct,0.8,rc,0.3596244794032598,"(0.0, 0.0, 0.828654, 0.268506)"
+ner__Qwen2_5-3B-Instruct,0.8,fo,1.0,
+ner__Qwen2_5-3B-Instruct,0.8,gsx_noverify,0.3596244794032598,"(0.0, 0.0, 0.828654, 0.268506)"
+ner__Qwen2_5-3B-Instruct,0.8,gsx_nodrop,0.3596244794032598,"(0.0, 0.0, 0.828654, 0.268506)"
+ner__Qwen2_5-3B-Instruct,0.8,gsx,0.3596244794032598,"(0.0, 0.0, 0.828654, 0.268506)"
+ner__Qwen2_5-3B-Instruct,0.9,rc,0.6380377784540207,"(0.0, 0.0, 0.907884, 0.140423)"
+ner__Qwen2_5-3B-Instruct,0.9,fo,1.0,
+ner__Qwen2_5-3B-Instruct,0.9,gsx_noverify,0.6380377784540207,"(0.0, 0.0, 0.907884, 0.140423)"
+ner__Qwen2_5-3B-Instruct,0.9,gsx_nodrop,0.6380377784540207,"(0.0, 0.0, 0.907884, 0.140423)"
+ner__Qwen2_5-3B-Instruct,0.9,gsx,0.6380377784540207,"(0.0, 0.0, 0.907884, 0.140423)"

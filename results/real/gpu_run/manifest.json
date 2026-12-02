@@ -1,0 +1,316 @@
+{
+  "config": {
+    "workloads": [
+      "absa_acs",
+      "ner"
+    ],
+    "proxies": [
+      "Qwen/Qwen2.5-0.5B-Instruct",
+      "Qwen/Qwen2.5-1.5B-Instruct",
+      "Qwen/Qwen2.5-3B-Instruct"
+    ],
+    "oracle": "Qwen/Qwen2.5-7B-Instruct",
+    "N": 20000,
+    "pool": 60000,
+    "shard": 512,
+    "max_new_tokens": 96,
+    "K": 8,
+    "seed": 2026,
+    "batch_proxy": 64,
+    "batch_oracle": 32,
+    "batch_verify": 64,
+    "check_records": 16,
+    "determinism_records": 128,
+    "pilot_records": 256,
+    "verify_variant": null,
+    "fp32_proxies": false,
+    "prefix_cache": true
+  },
+  "updated_unix": 1795717443.1780665,
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "bitsandbytes": "0.50.2",
+    "accelerate": "1.15.0",
+    "datasets": "4.8.5"
+  },
+  "data_agnews": {
+    "dataset": "fancyzhx/ag_news",
+    "split": "train",
+    "records": 60000,
+    "seed": 2026
+  },
+  "data_yelp": {
+    "dataset": "Yelp/yelp_review_full",
+    "split": "train",
+    "records": 60000,
+    "seed": 2026
+  },
+  "benchmark": {
+    "oracle": "Qwen/Qwen2.5-7B-Instruct",
+    "extract_records_per_s": 2.484,
+    "verify_candidates_per_s": 4.448,
+    "oracle_hours_by_N": {
+      "20000": 10.72,
+      "50000": 26.8
+    },
+    "peak_gpu_gb": 7.71
+  },
+  "model/Qwen2_5-0_5B-Instruct": {
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "role": "proxy",
+    "dtype": "float16",
+    "quantization": null,
+    "revision": null,
+    "eos_ids": [
+      151643,
+      151645
+    ],
+    "pad_id": 151643,
+    "yes_no_ids": [
+      9454,
+      2753
+    ],
+    "yes_no_single_token": [
+      true,
+      true
+    ]
+  },
+  "prefix_check/Qwen2_5-0_5B-Instruct/extract/absa_acs": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 263,
+    "sample": 16
+  },
+  "gpu_seconds": {
+    "proxy/absa_acs/Qwen2_5-0_5B-Instruct": 1084.6474537849426,
+    "proxy/ner/Qwen2_5-0_5B-Instruct": 1700.889325618744,
+    "proxy/absa_acs/Qwen2_5-1_5B-Instruct": 3042.9929761886597,
+    "proxy/ner/Qwen2_5-1_5B-Instruct": 2489.0956654548645,
+    "proxy/absa_acs/Qwen2_5-3B-Instruct": 2280.511010169983,
+    "proxy/ner/Qwen2_5-3B-Instruct": 4060.2643105983734,
+    "oracle/absa_acs/Qwen2_5-7B-Instruct": 4754.381205558777,
+    "oracle/ner/Qwen2_5-7B-Instruct": 6187.962801218033,
+    "verify/absa_acs": 10564.533709287643,
+    "verify/ner": 15050.421376943588,
+    "verify_pilot/absa_acs": 227.36128759384155,
+    "verify_pilot/ner": 344.55386877059937
+  },
+  "prefix_check/Qwen2_5-0_5B-Instruct/extract/ner": {
+    "agreement": 0.9375,
+    "enabled": true,
+    "prefix_tokens": 209,
+    "sample": 16
+  },
+  "peak_gpu_gb/Qwen2_5-0_5B-Instruct": 1.83,
+  "model/Qwen2_5-1_5B-Instruct": {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "role": "proxy",
+    "dtype": "float16",
+    "quantization": null,
+    "revision": null,
+    "eos_ids": [
+      151643,
+      151645
+    ],
+    "pad_id": 151643,
+    "yes_no_ids": [
+      9454,
+      2753
+    ],
+    "yes_no_single_token": [
+      true,
+      true
+    ]
+  },
+  "prefix_check/Qwen2_5-1_5B-Instruct/extract/absa_acs": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 263,
+    "sample": 16
+  },
+  "prefix_check/Qwen2_5-1_5B-Instruct/extract/ner": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 209,
+    "sample": 16
+  },
+  "peak_gpu_gb/Qwen2_5-1_5B-Instruct": 4.75,
+  "model/Qwen2_5-3B-Instruct": {
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "role": "proxy",
+    "dtype": "float16",
+    "quantization": null,
+    "revision": null,
+    "eos_ids": [
+      151643,
+      151645
+    ],
+    "pad_id": 151643,
+    "yes_no_ids": [
+      9454,
+      2753
+    ],
+    "yes_no_single_token": [
+      true,
+      true
+    ]
+  },
+  "prefix_check/Qwen2_5-3B-Instruct/extract/absa_acs": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 263,
+    "sample": 16
+  },
+  "prefix_check/Qwen2_5-3B-Instruct/extract/ner": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 209,
+    "sample": 16
+  },
+  "peak_gpu_gb/Qwen2_5-3B-Instruct": 8.12,
+  "model/Qwen2_5-7B-Instruct": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "role": "oracle",
+    "dtype": "float16",
+    "quantization": "nf4-4bit",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "eos_ids": [
+      151643,
+      151645
+    ],
+    "pad_id": 151643,
+    "yes_no_ids": [
+      9454,
+      2753
+    ],
+    "yes_no_single_token": [
+      true,
+      true
+    ]
+  },
+  "prefix_check/Qwen2_5-7B-Instruct/extract/absa_acs": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 263,
+    "sample": 16
+  },
+  "prefix_check/Qwen2_5-7B-Instruct/extract/ner": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 209,
+    "sample": 16
+  },
+  "prefix_check/Qwen2_5-7B-Instruct/verify/absa_acs": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 162,
+    "sample": 16
+  },
+  "prefix_check/Qwen2_5-7B-Instruct/verify/ner": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 106,
+    "sample": 16
+  },
+  "determinism/absa_acs": {
+    "records": 128,
+    "agreement_batch1_no_cache": 0.984375,
+    "agreement_rerun": 0.9921875,
+    "prefix_check": {
+      "agreement": 1.0,
+      "enabled": true,
+      "prefix_tokens": 263,
+      "sample": 16
+    },
+    "seconds": 367.4
+  },
+  "determinism/ner": {
+    "records": 128,
+    "agreement_batch1_no_cache": 0.9921875,
+    "agreement_rerun": 1.0,
+    "prefix_check": {
+      "agreement": 1.0,
+      "enabled": true,
+      "prefix_tokens": 209,
+      "sample": 16
+    },
+    "seconds": 404.5
+  },
+  "peak_gpu_gb/Qwen2_5-7B-Instruct": 9.7,
+  "prefix_check/Qwen2_5-7B-Instruct/pilot_v2a/absa_acs": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 225,
+    "sample": 16
+  },
+  "prefix_check/Qwen2_5-7B-Instruct/pilot_v2b/absa_acs": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 272,
+    "sample": 16
+  },
+  "prefix_check/Qwen2_5-7B-Instruct/pilot_v2c/absa_acs": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 196,
+    "sample": 16
+  },
+  "verify_variant/absa_acs": "v2c",
+  "verify_proxies/absa_acs": [
+    "Qwen/Qwen2.5-0.5B-Instruct",
+    "Qwen/Qwen2.5-1.5B-Instruct",
+    "Qwen/Qwen2.5-3B-Instruct"
+  ],
+  "prefix_check/Qwen2_5-7B-Instruct/verify_v2c/absa_acs": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 196,
+    "sample": 16
+  },
+  "prefix_check/Qwen2_5-7B-Instruct/pilot_v2a/ner": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 169,
+    "sample": 16
+  },
+  "prefix_check/Qwen2_5-7B-Instruct/pilot_v2b/ner": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 216,
+    "sample": 16
+  },
+  "prefix_check/Qwen2_5-7B-Instruct/pilot_v2c/ner": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 140,
+    "sample": 16
+  },
+  "verify_variant/ner": "v2b",
+  "verify_proxies/ner": [
+    "Qwen/Qwen2.5-0.5B-Instruct",
+    "Qwen/Qwen2.5-1.5B-Instruct",
+    "Qwen/Qwen2.5-3B-Instruct"
+  ],
+  "prefix_check/Qwen2_5-7B-Instruct/verify_v2b/ner": {
+    "agreement": 1.0,
+    "enabled": true,
+    "prefix_tokens": 216,
+    "sample": 16
+  },
+  "completed_oracle": {
+    "N": 20000,
+    "K": 8,
+    "workloads": [
+      "absa_acs",
+      "ner"
+    ],
+    "proxies": [
+      "Qwen/Qwen2.5-0.5B-Instruct",
+      "Qwen/Qwen2.5-1.5B-Instruct",
+      "Qwen/Qwen2.5-3B-Instruct"
+    ],
+    "oracle": "Qwen/Qwen2.5-7B-Instruct"
+  }
+}
