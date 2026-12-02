@@ -1,0 +1,8 @@
+# GPU pipeline (Google Colab provides torch). The pipeline records the installed
+# versions in manifest.json. Features used: generate() with output_logits and
+# stop_strings, and 4-bit NF4 quantization through bitsandbytes.
+-r requirements.txt
+transformers
+accelerate
+bitsandbytes
+datasets

@@ -1,0 +1,7 @@
+# CPU: library, tests, synthetic study, tables, and figures.
+# Tested with Python 3.13, numpy 2.5.3, scipy 1.18.1, pandas 3.0.5, matplotlib 3.11.2, pytest.
+numpy
+scipy
+pandas
+matplotlib
+pytest
