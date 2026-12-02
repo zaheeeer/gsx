@@ -118,8 +118,20 @@ python experiments/real_optima.py --caches <unzipped folder>/caches --out result
 python tools/make_tables.py --paper <paper folder>
 ```
 
+The cache files that `build_caches.py` writes are not in this repository. There are 12:
+for each workload and proxy, an `.npz` file with per-sentence scores, tuple counts, costs,
+and Verify answers, and a `__groups.json` file with the category labels. Neither kind holds
+any text. The six files of the review workload fall under the Yelp Dataset Terms of Use,
+which restrict sharing summaries of, or metrics related to, the Yelp data. The authors keep
+all twelve files and do not publish them. To rebuild them, run the notebook and then
+`build_caches.py` as above.
+
 ## License
 
-MIT (see LICENSE). The models and datasets keep their own licenses. On their Hugging Face
-model pages, Qwen2.5-7B-Instruct is Apache-2.0 and Qwen2.5-3B-Instruct is under the Qwen
-Research License; check each model page before reuse.
+MIT (see LICENSE) for the code. The models and datasets keep their own licenses. On their
+Hugging Face model pages, Qwen2.5-7B-Instruct is Apache-2.0 and Qwen2.5-3B-Instruct is under
+the Qwen Research License; check each model page before reuse. The real workloads use
+Yelp/yelp_review_full, governed by the Yelp Dataset Terms of Use, and fancyzhx/ag_news,
+provided for research and other non-commercial use. The repository contains no text from
+either dataset, and the MIT license does not cover the results derived from them under
+`results/real/`.

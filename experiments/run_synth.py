@@ -138,6 +138,7 @@ def write_csv(path: str, rows: list) -> None:
         for k in r:
             if k not in keys:
                 keys.append(k)
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=keys)
         w.writeheader()
